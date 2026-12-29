@@ -19,6 +19,46 @@
   "status_x": "pendente",
   "titulo": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'"
  },
+ "04dcf9156c": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "04dcf9156c",
+  "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/29/apos-incendio-destruir-pastelaria-mae-recupera-estabelecimento-que-ajuda-a-pagar-faculdade-de-medicina-das-filhas.ghtml",
+  "publicado_em": "2026-12-29T19:26:42+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Após incêndio destruir pastelaria, mãe recupera estabelecimento que ajuda a pagar faculdade de medicina das filhas"
+ },
+ "061e7119fe": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "061e7119fe",
+  "link": "https://www.metropoles.com/distrito-federal/golpista-toma-r-15-mil-de-idosa-com-promessa-de-dobrar-valor-em-5-meses",
+  "publicado_em": "2026-12-29T19:26:35+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Golpista toma R$ 15 mil de idosa com promessa de dobrar valor em 5 meses"
+ },
+ "0859bc8b20": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Agência Brasil",
+  "id": "0859bc8b20",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+  "publicado_em": "2026-12-29T18:45:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "EBC esclarece Justiça sobre a transmissão da posse presidencial"
+ },
+ "0ab2ae5af5": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Agência Brasil",
+  "id": "0ab2ae5af5",
+  "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre",
+  "publicado_em": "2026-12-29T18:51:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre"
+ },
  "0d034cd18b": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Poder360",
@@ -48,6 +88,46 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Ncuti Gatwa, ator de 'Sex Education', visita barbearia em Salvador"
+ },
+ "12d0edeedf": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "12d0edeedf",
+  "link": "https://www.metropoles.com/colunas/deixa-baixo/rodrigo-santanna-desabafa-sobre-futuro-do-humor-caricato-na-tv",
+  "publicado_em": "2026-12-29T19:45:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Rodrigo Sant’Anna desabafa sobre futuro do humor caricato na TV"
+ },
+ "138fe0517e": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "138fe0517e",
+  "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/29/tce-suspende-licitacao-de-r-32-milhoes-para-compra-de-medicamentos-em-ribeirao-preto-sp.ghtml",
+  "publicado_em": "2026-12-29T19:23:15+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "TCE suspende licitação de R$ 32 milhões para compra de medicamentos em Ribeirão Preto, SP"
+ },
+ "156ae684b4": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "156ae684b4",
+  "link": "https://www.metropoles.com/minas-gerais/cleitinho-diz-que-vai-acionar-a-justica-contra-reajuste-no-auxilio-moradia",
+  "publicado_em": "2026-12-29T19:30:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Cleitinho diz que vai acionar a Justiça contra reajuste no auxílio-moradia"
+ },
+ "16cae5688d": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "16cae5688d",
+  "link": "https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao",
+  "publicado_em": "2026-12-29T19:32:35+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Banco do Brasil: Lula oficializa troca no comando e indica Rossano Maranhão"
  },
  "17b10cd834": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -119,6 +199,16 @@
   "status_x": "pendente",
   "titulo": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo"
  },
+ "1fc0be96ba": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "1fc0be96ba",
+  "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/joseane-borges-morre-piauui.ghtml",
+  "publicado_em": "2026-12-29T19:26:06+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Joseane Borges, referência na luta pelos direitos de travestis e transexuais, morre aos 42 anos no PI"
+ },
  "1fd8a18379": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -169,6 +259,16 @@
   "status_x": "pendente",
   "titulo": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU"
  },
+ "280b5eb306": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Agência Brasil",
+  "id": "280b5eb306",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
+  "publicado_em": "2026-12-29T19:02:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Saiba como proteger a saúde dos idosos nos dias de calor intenso"
+ },
  "2a94fa9810": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "g1",
@@ -188,6 +288,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Conta de luz alta no verão? Veja seis formas de gastar menos com ar-condicionado"
+ },
+ "2e89989446": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "2e89989446",
+  "link": "https://www.metropoles.com/celebridades/bruna-biancardi-mostra-rostinho-da-3a-filha-com-neymar-pela-primeira-vez",
+  "publicado_em": "2026-12-29T19:21:20+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Bruna Biancardi mostra rostinho da 3ª filha com Neymar pela primeira vez"
  },
  "2ee7af57c0": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -219,6 +329,16 @@
   "status_x": "pendente",
   "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva"
  },
+ "3b76fdec07": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "3b76fdec07",
+  "link": "https://g1.globo.com/pr/parana/especial-publicitario/solarini-eficiencia-energetica-o-novo-valor-da-energia-nas-propriedades/noticia/2026/12/29/aquecimento-solar-reduz-gasto-com-agua-quente-em-empresas.ghtml",
+  "publicado_em": "2026-12-29T19:30:24+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Aquecimento solar reduz gasto com água quente em empresas"
+ },
  "3cec473cc9": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Metrópoles",
@@ -228,6 +348,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Virginia Fonseca, Fiuk e Viih Tube: quem são as piores celebridades de 2026"
+ },
+ "3cf7b3cd5f": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "3cf7b3cd5f",
+  "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/daniel-vorcaro-e-levado-da-papuda-a-hospital-em-brasilia-apos-dores-abdominais-fortes.ghtml",
+  "publicado_em": "2026-12-29T19:29:27+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes"
  },
  "3e6fdb0f9c": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -299,6 +429,16 @@
   "status_x": "pendente",
   "titulo": "América Latina não pode confiar nos EUA, diz ex-assessor de Obama"
  },
+ "52340744bd": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "52340744bd",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-tem-novo-recorde-de-temperatura-na-tarde-desta-terca-feira-29.shtml",
+  "publicado_em": "2026-12-29T19:40:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "São Paulo tem novo recorde de temperatura na tarde desta terça-feira (29)"
+ },
  "538f287cc9": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -319,6 +459,16 @@
   "status_x": "pendente",
   "titulo": "A indústria do bem-estar não sabe lidar com gente"
  },
+ "5f1db6b8dd": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "5f1db6b8dd",
+  "link": "https://www.metropoles.com/vida-e-estilo/mae-de-michael-jackson-katherine-de-96-anos-faz-rara-aparicao-nas-redes",
+  "publicado_em": "2026-12-29T19:37:17+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Mãe de Michael Jackson, Katherine, de 96 anos, faz rara aparição nas redes"
+ },
  "5f75e71c77": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "g1",
@@ -328,6 +478,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Morte de pai e filha em acidente: viúva conta que marido perdeu o controle do carro após tamanduá invadir pista"
+ },
+ "5fa9c08f52": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "5fa9c08f52",
+  "link": "https://www.metropoles.com/colunas/metropoles-games/sony-derruba-filme-de-demon-slayer-produzido-por-inteligencia-artificial",
+  "publicado_em": "2026-12-29T19:40:24+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Sony derruba filme de Demon Slayer produzido por inteligência artificial"
  },
  "60cebb0711": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -369,6 +529,26 @@
   "status_x": "pendente",
   "titulo": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos"
  },
+ "6a946f1e93": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "6a946f1e93",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/ufu-abre-concurso-com-salarios-de-ate-r-137-mil.ghtml",
+  "publicado_em": "2026-12-29T19:36:01+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "UFU abre concurso com salários de até R$ 13,7 mil"
+ },
+ "6d7d014a3a": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "6d7d014a3a",
+  "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/barreira-do-cabo-branco-em-joao-pessoa-tem-risco-de-deslizamento-agravado-por-queimadas-e-degradacao-ambiental-diz-mp.ghtml",
+  "publicado_em": "2026-12-29T19:27:49+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Barreira do Cabo Branco, em João Pessoa, tem risco de deslizamento agravado por queimadas e degradação ambiental, diz MP"
+ },
  "700b107316": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -378,6 +558,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo"
+ },
+ "70316b311f": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Agência Brasil",
+  "id": "70316b311f",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+  "publicado_em": "2026-12-29T19:00:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Déficit do Governo Central cai 55% em novembro"
  },
  "716eb350b5": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -398,6 +588,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Pedro Sampaio, Pablo, Tony Salles e mais: confira atrações do 1º dia do Festival Virada Salvador 2027"
+ },
+ "7620c89b24": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "7620c89b24",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mauriciostycer/2026/12/fraude-bilionaria-vira-novela-e-documentario-otimos-no-streaming.shtml",
+  "publicado_em": "2026-12-29T19:15:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Fraude bilionária vira novela e documentário ótimos no streaming"
  },
  "7a6c7e1e0d": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -449,6 +649,26 @@
   "status_x": "pendente",
   "titulo": "CNBB se diz solidária a cubanos e fala em 'momento de sofrimento'"
  },
+ "89abf7c65a": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "89abf7c65a",
+  "link": "https://www.metropoles.com/brasil/multas-de-transito-serao-emitidas-por-app-a-partir-de-1o-de-janeiro-de-2027",
+  "publicado_em": "2026-12-29T19:26:37+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Multas de trânsito serão emitidas por app a partir de 1º de janeiro de 2027"
+ },
+ "8cd5847227": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "8cd5847227",
+  "link": "https://www.metropoles.com/esportes/nba-wizards-trocam-anthony-davis-por-draymond-green-e-pacote-dos-warriors",
+  "publicado_em": "2026-12-29T19:20:31+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "NBA: Wizards trocam Anthony Davis por Draymond Green e pacote dos Warriors"
+ },
  "8f5b1d25ad": {
   "coletado_em": "2026-12-29T19:16:10+00:00",
   "fonte": "Agência Brasil",
@@ -458,6 +678,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Ministério reforça combate em áreas que levam fumaça a Santarém"
+ },
+ "93c7c84461": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "93c7c84461",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nunes-autoriza-r-14-bilhao-a-consorcio-que-vai-implantar-bonde-no-centro-de-sp-sem-licitacao.shtml",
+  "publicado_em": "2026-12-29T19:31:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação"
  },
  "958b1e6567": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -519,6 +749,46 @@
   "status_x": "pendente",
   "titulo": "Na ONU, EUA rebate críticas e acusa Cuba de violar os direitos humanos"
  },
+ "9e36181041": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Poder360",
+  "id": "9e36181041",
+  "link": "https://www.poder360.com.br/poder-congresso/alcolumbre-aumenta-valor-do-auxilio-moradia-em-89-para-r-10-400/",
+  "publicado_em": "2026-12-29T19:41:21+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Alcolumbre aumenta valor do auxílio-moradia em 89%, para R$ 10.400"
+ },
+ "a07b790032": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "a07b790032",
+  "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/conheca-a-historia-da-igreja-com-mais-de-200-anos-que-teve-torre-destruida-apos-temporal-em-cuiaba.ghtml",
+  "publicado_em": "2026-12-29T19:29:17+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Conheça a história da igreja com mais de 200 anos que teve torre destruída após temporal em Cuiabá"
+ },
+ "a1cfa8d4b9": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "a1cfa8d4b9",
+  "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/29/neymar-e-pai-de-cinco-filhos-veja-quem-sao.ghtml",
+  "publicado_em": "2026-12-29T19:35:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Neymar é pai de cinco filhos; veja quem são"
+ },
+ "a433b9e964": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "a433b9e964",
+  "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/irmaos-mortos-em-presidio-do-ap-foram-atacados-com-golpes-na-cabeca-mp-denuncia-suspeitos.ghtml",
+  "publicado_em": "2026-12-29T19:33:14+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Irmãos mortos em presídio do AP foram atacados com golpes na cabeça; MP denuncia suspeitos"
+ },
  "ad0394e39c": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Metrópoles",
@@ -528,6 +798,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Deputados brasileiros pedem que Congresso dos EUA barre ataques a Cuba"
+ },
+ "ad4ecb7f04": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "ad4ecb7f04",
+  "link": "https://g1.globo.com/ac/acre/noticia/2026/12/29/concurso-de-decoracao-natalina-abre-votacao-em-rio-branco-saiba-mais.ghtml",
+  "publicado_em": "2026-12-29T19:42:23+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Concurso de decoração natalina abre votação em Rio Branco; saiba mais"
  },
  "b10383c7be": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -558,6 +838,26 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Justiça determina que Sabesp normalize abastecimento de água em bairros afetados de Taubaté em 24 horas"
+ },
+ "b6c3bddff3": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "b6c3bddff3",
+  "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/aeroporto-do-galeao-bate-recorde-historico-e-chega-a-19-milhoes-de-passageiros-em-2026.ghtml",
+  "publicado_em": "2026-12-29T19:35:25+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Galeão bate recorde histórico e chega a 19 milhões de passageiros em 2026"
+ },
+ "bc8b636f7d": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "bc8b636f7d",
+  "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/29/jovem-e-morta-a-tiros-em-banca-de-jogo-do-bicho-ao-chegar-para-trabalhar.ghtml",
+  "publicado_em": "2026-12-29T19:42:15+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Jovem é morta a tiros em banca de jogo do bicho ao chegar para trabalhar"
  },
  "bcbc626501": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -619,6 +919,16 @@
   "status_x": "pendente",
   "titulo": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026"
  },
+ "c5f3b81d55": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "c5f3b81d55",
+  "link": "https://www.bbc.com/portuguese/articles/cmp33ykr22k6o?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2026-12-29T19:29:30+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento"
+ },
  "c77621e334": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -628,6 +938,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Especialistas consideram difícil Cuba manter indústria de drones militares"
+ },
+ "cb58d96288": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "cb58d96288",
+  "link": "https://www.metropoles.com/colunas/metropoles-games/ator-processa-a-rockstar-por-suposto-uso-da-imagem-dele-em-gta-6",
+  "publicado_em": "2026-12-29T19:29:29+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Ator processa a Rockstar por suposto uso da imagem dele em GTA 6"
  },
  "cd1033dc38": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -679,6 +999,26 @@
   "status_x": "pendente",
   "titulo": "OAB manifesta apoio à proposta de Fachin contra guerra de liminares"
  },
+ "d32a36a49a": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "d32a36a49a",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/mortes-da-embolada-ao-bolero-fez-da-seresta-um-lugar-de-encontro.shtml",
+  "publicado_em": "2026-12-29T19:16:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Mortes: Da embolada ao bolero, fez da seresta um lugar de encontro"
+ },
+ "d5bf805766": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "d5bf805766",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/estudo-aponta-que-governo-superestima-receitas-e-corte-de-gastos-em-previsoes-fiscais.shtml",
+  "publicado_em": "2026-12-29T19:39:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Estudo aponta que governo superestima receitas e corte de gastos em previsões fiscais"
+ },
  "d62ab173ad": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -699,6 +1039,16 @@
   "status_x": "pendente",
   "titulo": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE"
  },
+ "d956765cac": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "d956765cac",
+  "link": "https://www.metropoles.com/esportes/ex-atacante-italiano-rasga-elogios-a-thiago-silva-messi-dos-defensores",
+  "publicado_em": "2026-12-29T19:28:11+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Ex-atacante italiano rasga elogios a Thiago Silva: \"Messi dos defensores\""
+ },
  "db659cba9c": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Folha de S.Paulo",
@@ -708,6 +1058,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Movimentos sociais de esquerda organizam envio de ajuda humanitária a Cuba"
+ },
+ "dc9dc7a124": {
+  "coletado_em": "2026-12-29T19:47:21+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "dc9dc7a124",
+  "link": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2026-12-29T19:45:44+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Os dissidentes cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir"
  },
  "e02dc4f352": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
@@ -749,6 +1109,16 @@
   "status_x": "pendente",
   "titulo": "Lula escolhe Luciana Santos para assumir Ministério do Empreendedorismo"
  },
+ "ea28292765": {
+  "coletado_em": "2026-12-29T19:47:18+00:00",
+  "fonte": "Metrópoles",
+  "id": "ea28292765",
+  "link": "https://www.metropoles.com/minas-gerais/principio-de-incendio-atinge-hotel-ouro-minas-em-bh",
+  "publicado_em": "2026-12-29T19:34:07+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Princípio de incêndio atinge Hotel Ouro Minas em BH"
+ },
  "ed5c03104b": {
   "coletado_em": "2026-12-29T19:16:10+00:00",
   "fonte": "Agência Brasil",
@@ -779,6 +1149,16 @@
   "status_x": "pendente",
   "titulo": "CPTM decide manter extensão do Expresso Linha 10 até o Brás durante janeiro"
  },
+ "f35883ab3c": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "f35883ab3c",
+  "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/homem-e-preso-suspeito-de-armazenar-mais-de-46-mil-arquivos-de-violencia-sexual-infantil-em-tatui.ghtml",
+  "publicado_em": "2026-12-29T19:36:24+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Homem é preso suspeito de armazenar mais de 4,6 mil arquivos de violência sexual infantil em Tatuí"
+ },
  "f5baac6a20": {
   "coletado_em": "2026-12-29T19:16:11+00:00",
   "fonte": "Metrópoles",
@@ -798,5 +1178,15 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Após morte de gari em meio a onda de calor, prefeitura de Marizópolis, na PB, avalia possibilidade de mudança de horário de trabalho"
+ },
+ "fcf2f2648c": {
+  "coletado_em": "2026-12-29T19:47:20+00:00",
+  "fonte": "g1",
+  "id": "fcf2f2648c",
+  "link": "https://g1.globo.com/go/goias/noticia/2026/12/29/filho-de-mulher-que-morreu-apos-levar-choque-em-maquina-de-lavar-desabafa-tentando-suportar-a-dor.ghtml",
+  "publicado_em": "2026-12-29T19:29:21+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Filho de mulher que morreu após levar choque em máquina de lavar desabafa: 'Tentando suportar a dor'"
  }
 }
