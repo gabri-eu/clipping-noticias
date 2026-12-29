@@ -28,10 +28,15 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Baixar o código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          # Pega a versão MAIS RECENTE da main, e não a do momento em que a execução
+          # foi disparada. Assim uma execução que ficou na fila já recebe as notícias
+          # salvas pela anterior e não gera conflito no dados/noticias.json.
+          ref: main
 
       - name: Instalar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -57,18 +62,24 @@ jobs:
             echo "Nada novo para salvar."
           else
             git commit -m "Atualiza clipping"
-            git pull --rebase origin main
-            git push
+            if git pull --rebase origin main; then
+              git push
+            else
+              # Conflito (ex.: você aprovou posts enquanto o robô rodava): desiste de
+              # salvar só desta vez, sem apagar nada. A próxima execução coleta de novo.
+              git rebase --abort
+              echo "::warning::Dados desta execução não foram salvos (conflito com uma mudança mais nova). A próxima execução coleta de novo."
+            fi
           fi
 
       - name: Preparar o site
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Enviar o site
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - name: Publicar o site
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
