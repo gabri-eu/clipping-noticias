@@ -1,0 +1,59 @@
+:root {
+  --fundo: #f7f7f5;
+  --cartao: #ffffff;
+  --texto: #1c1c1c;
+  --suave: #5f6368;
+  --destaque: #0b57d0;
+  --borda: #e3e3e0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #141414;
+    --cartao: #1e1e1e;
+    --texto: #ececec;
+    --suave: #a0a0a0;
+    --destaque: #8ab4f8;
+    --borda: #2e2e2e;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+.topo, main, .rodape { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+.topo { padding-top: 32px; }
+h1 { margin: 0 0 4px; font-size: 1.8rem; }
+.descricao, .atualizado, .meta, .contagem, .rodape { color: var(--suave); }
+.atualizado { font-size: 0.9rem; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+.filtro {
+  border: 1px solid var(--borda); background: var(--cartao); color: var(--texto);
+  border-radius: 999px; padding: 4px 12px; cursor: pointer; font-size: 0.85rem;
+}
+.filtro.ativo { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.dia h2 {
+  font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--suave); margin: 32px 0 8px;
+}
+.noticia {
+  background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px;
+  padding: 14px 16px; margin-bottom: 10px;
+}
+.noticia h3 { margin: 2px 0 6px; font-size: 1.1rem; line-height: 1.35; }
+.noticia h3 a { color: var(--texto); text-decoration: none; }
+.noticia h3 a:hover { color: var(--destaque); text-decoration: underline; }
+.meta { margin: 0; font-size: 0.85rem; }
+.fonte { font-weight: 600; color: var(--destaque); }
+.resumo { margin: 0; }
+.previa {
+  white-space: pre-wrap; font-family: inherit; background: var(--fundo);
+  border-radius: 8px; padding: 10px; margin: 8px 0;
+}
+.id { font-size: 0.95rem; user-select: all; }
+.erro { color: #d93025; margin-left: 6px; }
+.vazio { margin: 32px 0; color: var(--suave); }
+.rodape { font-size: 0.8rem; padding-bottom: 32px; margin-top: 32px; }

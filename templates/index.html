@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.titulo }}</title>
+  <meta name="description" content="{{ site.descricao }}">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>{{ site.titulo }}</h1>
+    <p class="descricao">{{ site.descricao }}</p>
+    <p class="atualizado">Atualizado em {{ atualizado_em }} · {{ total }} notícias</p>
+    <nav class="filtros" aria-label="Filtrar por portal">
+      <button class="filtro ativo" data-fonte="">Todos</button>
+      {% for fonte in fontes %}
+      <button class="filtro" data-fonte="{{ fonte }}">{{ fonte }}</button>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main>
+    {% for dia in dias %}
+    <section class="dia">
+      <h2>{{ dia.titulo }}</h2>
+      {% for n in dia.noticias %}
+      <article class="noticia" data-fonte="{{ n.fonte }}">
+        <p class="meta"><span class="fonte">{{ n.fonte }}</span> · {{ n.hora }}</p>
+        <h3><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.titulo }}</a></h3>
+        {% if n.resumo %}<p class="resumo">{{ n.resumo }}</p>{% endif %}
+      </article>
+      {% endfor %}
+    </section>
+    {% else %}
+    <p class="vazio">Nenhuma notícia ainda. Rode o clipping para coletar.</p>
+    {% endfor %}
+  </main>
+
+  <footer class="rodape">
+    <p>Os resumos são escritos por IA a partir do título e do trecho publicado por cada portal.
+       Leia a matéria completa no site de origem.</p>
+  </footer>
+
+  <script>
+    // Filtro por portal: mostra só as notícias do botão clicado.
+    document.querySelectorAll(".filtro").forEach(function (botao) {
+      botao.addEventListener("click", function () {
+        var fonte = botao.dataset.fonte;
+        document.querySelectorAll(".filtro").forEach(function (b) { b.classList.remove("ativo"); });
+        botao.classList.add("ativo");
+        document.querySelectorAll(".noticia").forEach(function (n) {
+          n.hidden = fonte !== "" && n.dataset.fonte !== fonte;
+        });
+        document.querySelectorAll(".dia").forEach(function (d) {
+          d.hidden = !d.querySelector(".noticia:not([hidden])");
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Revisão dos posts · {{ site.titulo }}</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Revisão dos posts para o X</h1>
+    <p class="atualizado">Atualizado em {{ atualizado_em }} · modo do X: <strong>{{ modo_x }}</strong></p>
+    <p class="descricao">Para aprovar, copie o código (ID) de cada post e coloque um por linha no arquivo
+      <code>dados/aprovados.txt</code> do repositório. A próxima execução posta os aprovados.</p>
+  </header>
+
+  <main>
+    {% for n in pendentes %}
+    <article class="noticia revisao">
+      <p class="meta">ID <code class="id">{{ n.id }}</code> · <span class="fonte">{{ n.fonte }}</span> · {{ n.hora }}
+        {% if n.status_x == "erro" %}<span class="erro">falhou antes, pode aprovar de novo</span>{% endif %}</p>
+      <pre class="previa">{{ n.texto_post }}</pre>
+      <p class="contagem">{{ n.tamanho }} de 280 caracteres ·
+        <a href="{{ n.link }}" target="_blank" rel="noopener">matéria original</a></p>
+    </article>
+    {% else %}
+    <p class="vazio">Nenhum post esperando aprovação.</p>
+    {% endfor %}
+  </main>
+</body>
+</html>

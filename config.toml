@@ -1,0 +1,85 @@
+# =====================================================================
+# Configuração do clipping de notícias
+# Edite este arquivo para mudar fontes, modo de postagem e limites.
+# Linhas que começam com # são comentários e não fazem nada.
+# =====================================================================
+
+[geral]
+fuso_horario = "America/Sao_Paulo"
+# Quantos dias de notícias ficam guardados (no arquivo de dados e no site).
+dias_guardados = 3
+# Quantas notícias, no máximo, pegar de cada portal a cada execução.
+max_itens_por_fonte = 15
+# Tempo máximo (segundos) esperando cada portal responder.
+timeout_segundos = 20
+
+[ia]
+# true = a IA escreve um resumo curto; false = só a chamada (título + fonte).
+usar_resumo = true
+# Modelo da Anthropic usado nos resumos. Haiku é o mais barato.
+# Para mais qualidade (e custo bem maior), troque por "claude-opus-5-6".
+modelo = "claude-haiku-5-5"
+# Tamanho máximo do resumo, em caracteres.
+max_caracteres_resumo = 200
+
+[x]
+# "desligado"  = não posta nada no X (só o site é atualizado)
+# "aprovacao"  = posta só o que você aprovar (arquivo dados/aprovados.txt)
+# "automatico" = posta sozinho as notícias mais recentes, respeitando os limites
+modo = "aprovacao"
+# false = post sem link (US$ 0,015 cada); true = post com link (US$ 0,20 cada).
+incluir_link = false
+# Limites para controlar custo e não parecer spam.
+max_posts_por_execucao = 3
+max_posts_por_dia = 24
+
+[site]
+titulo = "Clipping de Notícias"
+descricao = "As últimas notícias dos principais portais, com resumo curto e link para a matéria original."
+# Endereço público do site (preencha depois de ativar o GitHub Pages).
+# Exemplo: "https://seu-usuario.github.io/clipping-noticias"
+url_base = ""
+
+# =====================================================================
+# Fontes (feeds RSS). Para desligar uma fonte, troque ativa = true por false.
+# Para adicionar, copie um bloco [[fontes]] inteiro e mude nome e url.
+# Rode "python main.py verificar" para testar quais feeds respondem.
+# =====================================================================
+
+[[fontes]]
+nome = "Agência Brasil"
+url = "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+ativa = true
+
+[[fontes]]
+nome = "Metrópoles"
+url = "https://www.metropoles.com/feed"
+ativa = true
+
+[[fontes]]
+nome = "g1"
+url = "https://g1.globo.com/rss/g1/"
+ativa = true
+
+[[fontes]]
+nome = "Folha de S.Paulo"
+url = "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+ativa = true
+
+[[fontes]]
+nome = "BBC News Brasil"
+url = "https://feeds.bbci.co.uk/portuguese/rss.xml"
+ativa = true
+
+[[fontes]]
+nome = "Poder360"
+url = "https://www.poder360.com.br/feed/"
+ativa = true
+
+# Desativado em 29/12/2026: este endereço responde, mas o feed está parado
+# (só traz 20 matérias de 27/02/2024, com links sem "https://..."). O site
+# não anuncia outro feed RSS. Reative se o portal voltar a atualizar o feed.
+[[fontes]]
+nome = "Correio Braziliense"
+url = "https://www.correiobraziliense.com.br/feed"
+ativa = false

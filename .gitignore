@@ -1,0 +1,9 @@
+# Chaves e segredos: nunca subir para o GitHub
+.env
+
+# Arquivos gerados
+site/
+__pycache__/
+*.pyc
+.venv/
+dados/*.tmp
