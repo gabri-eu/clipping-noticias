@@ -29,16 +29,6 @@
   "status_x": "pendente",
   "titulo": "GTA 6: pedido de registro de marca reforça rumores sobre modo RP"
  },
- "0163b19032": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "0163b19032",
-  "link": "https://www.metropoles.com/blog-do-noblat/enquetes/a-sorte-do-regime",
-  "publicado_em": "2026-12-30T09:00:10+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "A sorte do regime"
- },
  "019f496f75": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
   "fonte": "BBC News Brasil",
@@ -139,6 +129,26 @@
   "status_x": "pendente",
   "titulo": "Da queda de avião ao desafio no gelo da Antártida: as fotos que marcaram a região de Campinas em 2026"
  },
+ "03d30d73b0": {
+  "coletado_em": "2027-01-02T15:16:14+00:00",
+  "fonte": "Agência Brasil",
+  "id": "03d30d73b0",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/cena-musical-termina-temporada-de-shows-com-moyseis-marques",
+  "publicado_em": "2027-01-02T14:01:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Cena Musical termina temporada de shows com Moyseis Marques"
+ },
+ "0496b33f12": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "0496b33f12",
+  "link": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
+  "publicado_em": "2027-01-02T13:00:02+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam"
+ },
  "05901bb6d5": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
   "fonte": "Folha de S.Paulo",
@@ -189,15 +199,25 @@
   "status_x": "pendente",
   "titulo": "Brasil parabeniza chefe interina da ONU, mas lamenta falta de consenso"
  },
- "08a8803209": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "08a8803209",
-  "link": "https://www.poder360.com.br/poder-brasil/saiba-o-que-abre-e-o-que-fecha-no-feriado-de-ano-novo/",
-  "publicado_em": "2026-12-30T09:00:29+00:00",
+ "07c5b229a5": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "07c5b229a5",
+  "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/mototaxista-confessa-assassinato-de-estudante-desaparecida-em-pe",
+  "publicado_em": "2027-01-02T15:13:26+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Saiba o que abre e o que fecha no feriado de Ano Novo"
+  "titulo": "Mototaxista confessa assassinato de estudante desaparecida em PE"
+ },
+ "07fa62db43": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "07fa62db43",
+  "link": "https://www.metropoles.com/distrito-federal/na-mira/corpo-e-encontrado-as-margens-da-br-251-proximo-a-marinha-no-df",
+  "publicado_em": "2027-01-02T15:07:17+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Corpo é encontrado às margens da BR-251, próximo à Marinha, no DF"
  },
  "08df56faac": {
   "coletado_em": "2027-01-02T07:41:09+00:00",
@@ -218,6 +238,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor"
+ },
+ "096fe6f093": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "096fe6f093",
+  "link": "https://g1.globo.com/politica/noticia/2027/01/02/brasil-condena-retomada-de-ataques-dos-eua-ao-ira-violacao-ao-direito-internacional.ghtml",
+  "publicado_em": "2027-01-02T14:50:29+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Brasil condena retomada de ataques dos EUA e de Israel ao Irã: 'Violação ao direito internacional'"
  },
  "09cbd14b28": {
   "coletado_em": "2027-01-02T00:38:09+00:00",
@@ -579,16 +609,6 @@
   "status_x": "pendente",
   "titulo": "Lobo-guará visita santuário em Minas Gerais há mais de 40 anos; conheça a 'Hora do Lobo'"
  },
- "16313e7f0e": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "16313e7f0e",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/como-evitar-lesoes-durante-a-pratica-de-atividade-fisica-se-voce-tem-mais-de-40-anos.shtml",
-  "publicado_em": "2026-12-30T07:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Como evitar lesões durante a prática de atividade física se você tem mais de 40 anos"
- },
  "16708fbd30": {
   "coletado_em": "2026-12-30T23:32:03+00:00",
   "fonte": "Poder360",
@@ -598,16 +618,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Lula anuncia seus 41 ministros, um recorde; leia a lista completa"
- },
- "16bd71d7c4": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "16bd71d7c4",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/cafe-da-manha-discute-rumos-da-geopolitica-em-2027-apos-ataque-de-trump-a-cuba.shtml",
-  "publicado_em": "2026-12-30T08:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Café da Manhã discute rumos da geopolítica em 2027 após ataque de Trump a Cuba"
  },
  "16deffb673": {
   "coletado_em": "2027-01-01T10:55:45+00:00",
@@ -629,16 +639,6 @@
   "status_x": "pendente",
   "titulo": "João Fonseca tenta deixar lesões para trás após ano de boas vitórias e frustrações"
  },
- "181443798d": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "181443798d",
-  "link": "https://g1.globo.com/ac/acre/noticia/2026/12/30/acre-tem-reducao-de-7percent-no-numero-de-nascimentos-em-2026-aponta-levantamento.ghtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Acre tem redução de 7% no número de nascimentos em 2026, aponta levantamento"
- },
  "18181cce70": {
   "coletado_em": "2026-12-30T17:38:38+00:00",
   "fonte": "g1",
@@ -648,16 +648,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Adolescentes são apreendidos com armas, munições e drogas em Paracambi"
- },
- "181dc4a465": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "181dc4a465",
-  "link": "https://www.metropoles.com/blog-do-noblat/ricardo-noblat/na-onu-reduzida-a-teatro-a-unica-regra-que-vale-e-a-lei-da-forca",
-  "publicado_em": "2026-12-30T07:30:55+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Na ONU reduzida a teatro, a única regra que vale é a lei da força"
  },
  "1843ba105c": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
@@ -678,16 +668,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde"
- },
- "19371e78a5": {
-  "coletado_em": "2026-12-30T09:15:15+00:00",
-  "fonte": "Agência Brasil",
-  "id": "19371e78a5",
-  "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-  "publicado_em": "2026-12-30T00:17:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Lula telefona para presidente de Cuba e presta solidariedade"
  },
  "19594b7bad": {
   "coletado_em": "2026-12-30T17:38:36+00:00",
@@ -729,16 +709,6 @@
   "status_x": "pendente",
   "titulo": "Prefeitura de Santos lamenta morte de Diógenes: \"Para sempre na memória\""
  },
- "1a55810656": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "1a55810656",
-  "link": "https://www.poder360.com.br/poder-internacional/carteis-so-entendem-linguagem-da-espada-diz-secretario-de-guerra-dos-eua/",
-  "publicado_em": "2026-12-30T02:47:34+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Cartéis só entendem “linguagem da espada”, diz secretário de Guerra dos EUA"
- },
  "1ab3a2c9c3": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
   "fonte": "Folha de S.Paulo",
@@ -758,36 +728,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "PM prende Lindemberg, do caso Eloá, após saída temporária ser revogada"
- },
- "1b32d96fca": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "1b32d96fca",
-  "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-armas-de-cuba-podem-ter-tecnologia-iraniana/",
-  "publicado_em": "2026-12-30T01:46:33+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Trump diz que armas de Cuba podem ter tecnologia iraniana"
- },
- "1b9867d207": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "1b9867d207",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/apesar-de-reveses-2026-sinaliza-que-ainda-ha-esperanca-para-frear-o-aquecimento-global.shtml",
-  "publicado_em": "2026-12-30T08:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Apesar de reveses, 2026 sinaliza que ainda há esperança para frear o aquecimento global"
- },
- "1c4267e87d": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "1c4267e87d",
-  "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/30/retrospectiva-2026-a-idosa-estudada-pela-usp-que-completou-115-anos-com-festa-em-sao-pedro.ghtml",
-  "publicado_em": "2026-12-30T08:00:01+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Retrospectiva 2026: a idosa estudada pela USP que completou 115 anos com festa em São Pedro"
  },
  "1c6abd45b2": {
   "coletado_em": "2026-12-31T21:20:47+00:00",
@@ -818,16 +758,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Moradores do DF reclamam de infestação de carrapatos por falta de roçagem"
- },
- "1ce29f551f": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "1ce29f551f",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/veja-cuidados-ao-comer-fora-de-casa-no-ano-novo-e-nas-ferias-de-verao.shtml",
-  "publicado_em": "2026-12-30T07:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Veja cuidados ao comer fora de casa no Ano-Novo e nas férias de verão"
  },
  "1d14e569fa": {
   "coletado_em": "2027-01-02T07:41:10+00:00",
@@ -879,6 +809,16 @@
   "status_x": "pendente",
   "titulo": "Ex-Vasco e pai de menina de 3 anos: quem era Arthur Sales, jogador do ES que morreu após choque de cabeça em treino"
  },
+ "1e78680cbf": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "1e78680cbf",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2027/01/empresa-finlandesa-produz-proteina-a-partir-de-microbios-e-gases.shtml",
+  "publicado_em": "2027-01-02T15:00:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Empresa finlandesa produz proteína a partir de micróbios e gases"
+ },
  "1e8d11f7b1": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
   "fonte": "Poder360",
@@ -909,16 +849,6 @@
   "status_x": "pendente",
   "titulo": "Corpo de goleiro do Santos é encontrado após acidente em Búzios"
  },
- "214111697d": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "214111697d",
-  "link": "https://www.metropoles.com/colunas/tacio-lorran/mpf-nega-acordo-a-deputada-federal-condenada-por-rachadinha",
-  "publicado_em": "2026-12-30T07:00:48+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "MPF nega acordo a deputada federal condenada por rachadinha"
- },
  "2179625b5e": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
   "fonte": "Folha de S.Paulo",
@@ -928,16 +858,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Gusttavo Lima exibe novo visual sem barba e apaga todas as fotos do perfil"
- },
- "21a35d8860": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "21a35d8860",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/posse-de-lula-tera-esplanada-fechada-por-quase-uma-semana-e-reforco-da-fiscalizacao-nas-rodovias.shtml",
-  "publicado_em": "2026-12-30T07:04:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Posse de Lula terá Esplanada fechada por quase uma semana e reforço da fiscalização nas rodovias"
  },
  "22219194d1": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
@@ -1019,15 +939,15 @@
   "status_x": "pendente",
   "titulo": "Conheça o primeiro bebê nascido em Volta Redonda em 2027"
  },
- "2454a91425": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "2454a91425",
-  "link": "https://www.metropoles.com/brasil/saiba-como-esta-a-composicao-do-novo-governo-as-vesperas-da-posse-de-lula-4",
-  "publicado_em": "2026-12-30T07:30:45+00:00",
+ "2492ca3d62": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "2492ca3d62",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/homem-morre-apos-colisao-entre-motos-aquaticas-no-guaruja-sp.shtml",
+  "publicado_em": "2027-01-02T13:48:00+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Saiba como está a composição do novo governo às vésperas da posse de Lula 4"
+  "titulo": "Homem morre após colisão entre motos aquáticas em Guarujá (SP)"
  },
  "24f5d8bd68": {
   "coletado_em": "2027-01-01T10:55:45+00:00",
@@ -1058,16 +978,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Polêmicas da Copa do Mundo, crime organizado e Master lideraram repercussão nas redes em 2026"
- },
- "272d7ebe4b": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "272d7ebe4b",
-  "link": "https://www.poder360.com.br/poder-governo/com-20-vezes-menos-posts-que-lula-janja-tem-o-dobro-de-interacoes/",
-  "publicado_em": "2026-12-30T09:02:52+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Com 20 vezes menos posts que Lula, Janja tem o dobro de interações"
  },
  "27c05fa4d7": {
   "coletado_em": "2027-01-01T02:40:26+00:00",
@@ -1159,6 +1069,26 @@
   "status_x": "pendente",
   "titulo": "China deve evitar grandes brigas em 2027 para proteger congresso de Xi"
  },
+ "2cd355bd16": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "2cd355bd16",
+  "link": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/corpo-de-idoso-morto-por-motociclista-apos-festa-de-ano-novo-e-velado-em-guarulhos-na-grande-sp.ghtml",
+  "publicado_em": "2027-01-02T15:06:39+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Corpo de idoso morto por motociclista após festa de Ano-Novo é velado em Guarulhos, na Grande SP"
+ },
+ "2cd711f40d": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "2cd711f40d",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2027/01/shakira-envia-audio-para-fas-brasileiros-e-diz-estar-ansiosa-para-reencontro.shtml",
+  "publicado_em": "2027-01-02T13:20:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Shakira envia áudio para fãs brasileiros e diz estar ansiosa para reencontro"
+ },
  "2d04eb750e": {
   "coletado_em": "2027-01-01T18:50:28+00:00",
   "fonte": "Metrópoles",
@@ -1168,16 +1098,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Richarlison e Amanda chegam juntos com filho à Turquia após crise"
- },
- "2d1993dd13": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "2d1993dd13",
-  "link": "https://www.metropoles.com/mundo/ira-x-eua-trump-e-infantino-como-a-politica-fez-parte-da-copa-2026",
-  "publicado_em": "2026-12-30T07:30:33+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Irã x EUA, Trump e Infantino: como a política fez parte da Copa 2026"
  },
  "2d53599ea4": {
   "coletado_em": "2027-01-01T18:50:30+00:00",
@@ -1249,16 +1169,6 @@
   "status_x": "pendente",
   "titulo": "VÍDEOS: MG2 de quarta-feira, 30 de dezembro de 2026"
  },
- "2ee85cdc4a": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "2ee85cdc4a",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/megalodonte-talvez-nao-tenha-alcancado-distribuicao-do-tubarao-branco-no-planeta.shtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Megalodonte talvez não tenha alcançado distribuição do tubarão-branco no planeta"
- },
  "2f02dafb56": {
   "coletado_em": "2026-12-31T14:22:31+00:00",
   "fonte": "g1",
@@ -1278,6 +1188,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Ceia da virada: quais alimentos evitar para não broxar na hora H"
+ },
+ "2ff8d4e81f": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "2ff8d4e81f",
+  "link": "https://www.poder360.com.br/poder-internacional/ataques-dos-eua-e-de-israel-deixam-97-mortos-e-389-feridos-diz-ira/",
+  "publicado_em": "2027-01-02T14:23:44+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Ataques dos EUA e de Israel deixam 97 mortos e 389 feridos, diz Irã"
  },
  "30aa8ed58e": {
   "coletado_em": "2027-01-02T07:41:12+00:00",
@@ -1318,6 +1238,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "'His & Hers' lidera audiência nos EUA e supera rivais em 2026"
+ },
+ "31939f8ea8": {
+  "coletado_em": "2027-01-02T15:16:14+00:00",
+  "fonte": "Agência Brasil",
+  "id": "31939f8ea8",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
+  "publicado_em": "2027-01-02T11:32:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Famílias reaproveitam material escolar para reduzir despesas"
  },
  "31aa4223ff": {
   "coletado_em": "2027-01-01T18:50:31+00:00",
@@ -1619,6 +1549,16 @@
   "status_x": "pendente",
   "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão no caso Odebrecht"
  },
+ "3b19ae98c7": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "3b19ae98c7",
+  "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/ataque-a-tiros-deixa-tres-mortos-incluindo-dois-irmaos-em-se",
+  "publicado_em": "2027-01-02T14:55:23+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Ataque a tiros deixa três mortos, incluindo dois irmãos, em SE"
+ },
  "3baff4a6a6": {
   "coletado_em": "2027-01-02T00:38:06+00:00",
   "fonte": "Agência Brasil",
@@ -1648,26 +1588,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Primeiro dia de 2027 terá calor extremo e temporais em várias regiões"
- },
- "3c72916299": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "3c72916299",
-  "link": "https://www.poder360.com.br/poder-governo/lula-e-janja-somam-83-das-interacoes-online-da-cupula-do-governo/",
-  "publicado_em": "2026-12-30T09:00:33+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Lula e Janja somam 83% das interações online da cúpula do governo"
- },
- "3d37db6e44": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "3d37db6e44",
-  "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
-  "publicado_em": "2026-12-30T09:02:01+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Assista ao Bom Dia ES"
  },
  "3d8fb4d85f": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
@@ -1699,6 +1619,16 @@
   "status_x": "pendente",
   "titulo": "Grandes economias devem resistir ao impacto da IA no emprego em 2027"
  },
+ "3eaaddee15": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "3eaaddee15",
+  "link": "https://www.bbc.com/portuguese/articles/cq9vvg24p4d7o?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2027-01-02T14:49:30+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "O que é a 'Mãe de Todas as Bombas' e qual o poder da arma dos EUA usada em ataques ao Irã"
+ },
  "3eac2a0713": {
   "coletado_em": "2026-12-30T23:32:01+00:00",
   "fonte": "g1",
@@ -1708,6 +1638,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "'Operação Muralha': Belém fiscaliza venda e uso de fogos com estampido até a virada de 2027"
+ },
+ "3f46d36603": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "3f46d36603",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/chuvas-deixam-22-desalojados-e-uma-motociclista-ferida-em-sp.shtml",
+  "publicado_em": "2027-01-02T13:21:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Chuvas deixam 22 desalojados e uma motociclista ferida em SP"
  },
  "4071f2ed69": {
   "coletado_em": "2026-12-31T21:20:48+00:00",
@@ -1728,6 +1668,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "2027: Singularidade incerta, reconfiguração inevitável"
+ },
+ "40b387c18e": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "40b387c18e",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/mortes-em-acidente-expoem-desafio-de-buzios-em-meio-a-acusacao-de-corrupcao-e-aumento-de-lanchas.shtml",
+  "publicado_em": "2027-01-02T15:13:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Mortes em acidente expõem desafio de Búzios em meio a acusação de corrupção e aumento de lanchas"
  },
  "40c4474c1c": {
   "coletado_em": "2027-01-02T07:41:12+00:00",
@@ -1758,16 +1708,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "1927: Empresas se unem, e famosos filmes devem ser exibidos em SP"
- },
- "4243bf5194": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "4243bf5194",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/mineradora-canadense-com-investidor-ligado-a-trump-busca-retomar-operacoes-em-cuba.shtml",
-  "publicado_em": "2026-12-30T07:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Mineradora canadense com investidor ligado a Trump busca retomar operações em Cuba"
  },
  "4246062c05": {
   "coletado_em": "2026-12-30T17:38:35+00:00",
@@ -1808,6 +1748,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Companhias aéreas devem ter margem apertada em 2027 com pressão de combustível e dólar"
+ },
+ "44b549d8f3": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "44b549d8f3",
+  "link": "https://www.poder360.com.br/poder-internacional/casa-branca-diz-que-ira-tinha-planos-para-matar-trump-e-jd-vance/",
+  "publicado_em": "2027-01-02T12:13:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Casa Branca diz que Irã tinha planos para matar Trump e JD Vance"
  },
  "44d7b328da": {
   "coletado_em": "2027-01-01T02:40:25+00:00",
@@ -1949,6 +1899,26 @@
   "status_x": "pendente",
   "titulo": "Campeão da Libertadores pelo Inter, Taison deixará os gramados em 2027"
  },
+ "48e40e46e0": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "48e40e46e0",
+  "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2027/01/02/crianca-de-4-anos-morre-ao-cair-do-quinto-andar-em-juiz-de-fora.ghtml",
+  "publicado_em": "2027-01-02T14:50:08+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Criança de 4 anos morre ao cair do quinto andar em Juiz de Fora"
+ },
+ "4908ce9e1a": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "4908ce9e1a",
+  "link": "https://www.poder360.com.br/poder-internacional/espaco-aereo-registra-apagao-de-voos-no-ira-e-em-paises-arabes/",
+  "publicado_em": "2027-01-02T14:57:51+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Espaço aéreo registra apagão de voos no Irã e em países árabes"
+ },
  "492ba3b8cd": {
   "coletado_em": "2026-12-30T23:31:58+00:00",
   "fonte": "Metrópoles",
@@ -1959,6 +1929,16 @@
   "status_x": "pendente",
   "titulo": "Casa Civil conclui checagem a tempo e Lula anuncia todos os ministros"
  },
+ "49447b991a": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "49447b991a",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/darwin-e-deus/2027/01/os-grandes-livros-de-ciencia-historia-e-fantasia-que-li-em-2026.shtml",
+  "publicado_em": "2027-01-02T15:01:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Os grandes livros de ciência, história e fantasia que li em 2026"
+ },
  "497f3ffc30": {
   "coletado_em": "2026-12-31T21:20:49+00:00",
   "fonte": "Poder360",
@@ -1968,16 +1948,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Temporais atingem 157 cidades do RS e deixam 2 mortos"
- },
- "49905c9543": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "49905c9543",
-  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/30/video-recem-nascido-de-27-dias-representa-menino-jesus-em-missa-de-natal-e-emociona-fieis-em-uberlandia.ghtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "VÍDEO: Recém-nascido de 27 dias representa Menino Jesus em missa de Natal e emociona fiéis em Uberlândia"
  },
  "49b53d7473": {
   "coletado_em": "2027-01-01T18:50:30+00:00",
@@ -2008,16 +1978,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "De símbolo da riqueza da borracha a Patrimônio Mundial: Teatro Amazonas completa 130 anos"
- },
- "4bcb697fde": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "4bcb697fde",
-  "link": "https://www.metropoles.com/brasil/guerras-relacao-com-os-eua-e-eleicao-marcaram-flutuacao-do-dolar-em-2026",
-  "publicado_em": "2026-12-30T07:30:08+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Guerras, relação com os EUA e eleição marcaram flutuação do dólar em 2026"
  },
  "4c3ce30973": {
   "coletado_em": "2026-12-31T21:20:46+00:00",
@@ -2089,16 +2049,6 @@
   "status_x": "pendente",
   "titulo": "EPTV 2 Piracicaba ao vivo"
  },
- "4e7bb9e861": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "4e7bb9e861",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/pai-de-primeira-viagem-diogenes-goleiro-do-santos-desaparecido-faz-26-anos-na-proxima-semana.shtml",
-  "publicado_em": "2026-12-30T08:29:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana"
- },
  "4e913bfa14": {
   "coletado_em": "2026-12-30T17:38:36+00:00",
   "fonte": "Metrópoles",
@@ -2169,6 +2119,16 @@
   "status_x": "pendente",
   "titulo": "Mega da Virada: bolão que apostou R$ 11 milhões em Goiás ganhou mais de R$ 294 mil"
  },
+ "50659d0e15": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "50659d0e15",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/china-russia-e-europa-condenam-retomada-da-guerra-no-ira-apos-ataques-de-eua-e-israel.shtml",
+  "publicado_em": "2027-01-02T13:16:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "China, Rússia e Europa condenam retomada da guerra no Irã após ataques de EUA e Israel"
+ },
  "509f31f425": {
   "coletado_em": "2026-12-30T23:31:58+00:00",
   "fonte": "Metrópoles",
@@ -2178,16 +2138,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Conselho Monetário reduz juros da faixa 3 do Minha Casa, Minha Vida"
- },
- "50b2db2599": {
-  "coletado_em": "2026-12-30T09:15:15+00:00",
-  "fonte": "Agência Brasil",
-  "id": "50b2db2599",
-  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
-  "publicado_em": "2026-12-30T00:07:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)"
  },
  "50b8f3ffa3": {
   "coletado_em": "2026-12-30T17:38:38+00:00",
@@ -2239,6 +2189,16 @@
   "status_x": "pendente",
   "titulo": "Prêmio de mais de R$ 1 bi: veja prazos da Mega da Virada"
  },
+ "5199af0105": {
+  "coletado_em": "2027-01-02T15:16:14+00:00",
+  "fonte": "Agência Brasil",
+  "id": "5199af0105",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+  "publicado_em": "2027-01-02T12:15:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Nova regra muda destinação da poupança para imóveis"
+ },
  "51dcb43fe9": {
   "coletado_em": "2027-01-01T10:55:44+00:00",
   "fonte": "Agência Brasil",
@@ -2258,16 +2218,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel"
- },
- "525dd3d992": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "525dd3d992",
-  "link": "https://www.poder360.com.br/poder-seguranca-publica/esplanada-dos-ministerios-ficara-fechada-por-7-dias-entenda/",
-  "publicado_em": "2026-12-30T09:00:43+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Esplanada dos Ministérios ficará fechada por 7 dias; entenda"
  },
  "52a7859391": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
@@ -2509,16 +2459,6 @@
   "status_x": "pendente",
   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão"
  },
- "5af1939363": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "5af1939363",
-  "link": "https://g1.globo.com/ciencia/noticia/2026/12/30/china-registra-recorde-de-99-lancamentos-espaciais-em-2026.ghtml",
-  "publicado_em": "2026-12-30T08:00:04+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "China registra recorde de 99 lançamentos espaciais em 2026"
- },
  "5b9fd1eb31": {
   "coletado_em": "2026-12-31T06:04:14+00:00",
   "fonte": "Metrópoles",
@@ -2559,16 +2499,6 @@
   "status_x": "pendente",
   "titulo": "Corpos de Diógenes, filho, mãe e babá serão embalsamados; entenda"
  },
- "5bdb9d0391": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "5bdb9d0391",
-  "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-  "publicado_em": "2026-12-30T08:52:24+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Assista ao Jornal da Manhã"
- },
  "5c37195dc0": {
   "coletado_em": "2026-12-31T06:04:16+00:00",
   "fonte": "Poder360",
@@ -2598,16 +2528,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "CNH, casa nova, viagens e até Oscar... os desejos dos famosos para 2027"
- },
- "5e28e8c768": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "BBC News Brasil",
-  "id": "5e28e8c768",
-  "link": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
-  "publicado_em": "2026-12-30T08:43:22+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA"
  },
  "5e5511d5a3": {
   "coletado_em": "2026-12-31T21:20:46+00:00",
@@ -2789,16 +2709,6 @@
   "status_x": "pendente",
   "titulo": "Mais de 17 mil imóveis foram comercializados na Região Metropolitana em 12 meses"
  },
- "63db3fb3ac": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "63db3fb3ac",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/concessionaria-planeja-ponte-aerea-entre-congonhas-e-aeroporto-de-buenos-aires.shtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Concessionária planeja ponte aérea entre Congonhas e aeroporto de Buenos Aires"
- },
  "64ab67127d": {
   "coletado_em": "2026-12-30T23:31:58+00:00",
   "fonte": "Agência Brasil",
@@ -2808,16 +2718,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa"
- },
- "64ad7c9778": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "64ad7c9778",
-  "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/30/chuvas-deixam-desabrigados-manchas-de-oleo-atingem-praias-e-mais-de-100-pessoas-passam-mal-apos-comer-em-pizzaria-relembre-fatos-que-marcaram-a-paraiba-em-2026.ghtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Chuvas deixam desabrigados, manchas de óleo atingem praias e mais de 100 pessoas passam mal após comer em pizzaria; relembre fatos que marcaram a Paraíba em 2026"
  },
  "65dd89d2de": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
@@ -2829,16 +2729,6 @@
   "status_x": "pendente",
   "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba"
  },
- "65ed6de294": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "65ed6de294",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/aliados-de-kassio-veem-mais-chance-de-sucesso-em-revisao-de-pena-de-ex-ministro-do-que-de-bolsonaro.shtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Aliados de Kassio veem mais chance de sucesso em revisão de pena de ex-ministro do que de Bolsonaro"
- },
  "65eecbbd2b": {
   "coletado_em": "2027-01-02T07:41:10+00:00",
   "fonte": "g1",
@@ -2848,6 +2738,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "'Grande conquista': pescadora de 25 anos captura peixe gigante de 76 quilos em SC; VÍDEO"
+ },
+ "6606368da8": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "6606368da8",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/algum-suplemento-para-ressaca-realmente-funciona.shtml",
+  "publicado_em": "2027-01-02T15:00:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Algum suplemento para ressaca realmente funciona?"
  },
  "663ae18cef": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
@@ -2979,6 +2879,16 @@
   "status_x": "pendente",
   "titulo": "Controladoria processa empresas ligadas ao Natal de SP por caso SPTuris"
  },
+ "69c1162a2e": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "69c1162a2e",
+  "link": "https://www.metropoles.com/brasil/justica-nega-recurso-do-novo-para-impedir-festival-da-posse-de-lula",
+  "publicado_em": "2027-01-02T14:53:10+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Justiça nega recurso do Novo para impedir festival da posse de Lula"
+ },
  "6a44219cc4": {
   "coletado_em": "2027-01-02T07:41:12+00:00",
   "fonte": "BBC News Brasil",
@@ -3008,6 +2918,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "SP destina a menor parcela do orçamento de 2027 para a Secretaria da Mulher"
+ },
+ "6b8d1791fe": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "6b8d1791fe",
+  "link": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2027-01-02T12:21:26+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Análise: Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso"
  },
  "6b8e79c386": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
@@ -3069,6 +2989,16 @@
   "status_x": "pendente",
   "titulo": "Péricles abre temporada de pagode em São Paulo; veja agenda de shows da semana"
  },
+ "6e5ce2afc1": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "6e5ce2afc1",
+  "link": "https://www.metropoles.com/sao-paulo/caso-eloa-lindemberg-deixa-a-prisao-temporariamente-apos-nova-decisao",
+  "publicado_em": "2027-01-02T15:13:17+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Caso Eloá: Lindemberg deixa a prisão temporariamente após nova decisão"
+ },
  "6eb279928d": {
   "coletado_em": "2026-12-31T14:22:30+00:00",
   "fonte": "Agência Brasil",
@@ -3078,16 +3008,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Ano paralímpico brasileiro tem pódio na neve e recordes mundiais"
- },
- "6ef28a32c0": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "6ef28a32c0",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/notificacao-de-multas-de-transito-deixa-de-ser-feita-por-correios-a-partir-do-dia-1o-veja-o-que-muda.shtml",
-  "publicado_em": "2026-12-30T07:15:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Notificação de multas de trânsito deixa de ser feita por correios a partir do dia 1º; veja o que muda"
  },
  "6efa89cb8b": {
   "coletado_em": "2027-01-02T07:41:12+00:00",
@@ -3329,16 +3249,6 @@
   "status_x": "pendente",
   "titulo": "Lula se irrita com divulgação antecipada da lista de ministros"
  },
- "768b4087ae": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "768b4087ae",
-  "link": "https://www.metropoles.com/brasil/lula-encerra-terceiro-mandato-com-76-viagens-internacionais-a-43-paises",
-  "publicado_em": "2026-12-30T07:30:21+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Lula encerra terceiro mandato com 76 viagens internacionais a 43 países"
- },
  "7692ee18ba": {
   "coletado_em": "2027-01-01T18:50:31+00:00",
   "fonte": "Folha de S.Paulo",
@@ -3489,15 +3399,15 @@
   "status_x": "pendente",
   "titulo": "Trump anuncia tarifa de 15% sobre cobre refinado"
  },
- "7afc33cc2a": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "7afc33cc2a",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/o-que-aconteceu-na-politica-cultural-brasileira-em-2026-das-bets-ao-streaming.shtml",
-  "publicado_em": "2026-12-30T07:00:00+00:00",
+ "7af44a123d": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "7af44a123d",
+  "link": "https://g1.globo.com/mg/centro-oeste/noticia/2027/01/02/crianca-de-3-anos-morre-afogada-em-piscina-de-sitio-no-interior-de-mg.ghtml",
+  "publicado_em": "2027-01-02T15:09:26+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "O que aconteceu na política cultural brasileira em 2026, das bets ao streaming"
+  "titulo": "Criança de 3 anos morre afogada em piscina de sítio no interior de MG"
  },
  "7c301cf194": {
   "coletado_em": "2027-01-01T18:50:31+00:00",
@@ -3599,6 +3509,16 @@
   "status_x": "pendente",
   "titulo": "Açaí envenenado, acidente de lancha, queda de criança em prédio: veja o que bombou no g1 Ribeirão Preto e Franca em 2026"
  },
+ "7fd0e18143": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "7fd0e18143",
+  "link": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/intensidade-da-explosao-que-matou-tres-familiares-no-abc-e-compativel-com-fogos-de-venda-restrita-diz-especialista.ghtml",
+  "publicado_em": "2027-01-02T14:49:19+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Intensidade da explosão que matou três familiares no ABC é compatível com fogos de venda restrita, diz especialista"
+ },
  "7ff1152b2e": {
   "coletado_em": "2026-12-31T21:20:48+00:00",
   "fonte": "Folha de S.Paulo",
@@ -3679,15 +3599,15 @@
   "status_x": "pendente",
   "titulo": "VÍDEO: Incêndio destrói lanchonete e provoca fumaça intensa em Águas de Lindóia"
  },
- "82aac112aa": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "82aac112aa",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/higra-que-atende-mineracao-e-saneamento-implementa-escala-4x3-com-jornada-diaria-de-10-horas.shtml",
-  "publicado_em": "2026-12-30T07:00:00+00:00",
+ "82c75c6650": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "82c75c6650",
+  "link": "https://www.metropoles.com/distrito-federal/celina-promete-choque-de-gestao-com-plano-de-demissao-voluntaria-no-brb",
+  "publicado_em": "2027-01-02T14:46:43+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Higra, que atende mineração e saneamento, implementa escala 4x3 com jornada diária de 10 horas"
+  "titulo": "Celina promete \"choque de gestão\" com plano de demissão voluntária no BRB"
  },
  "8371299af1": {
   "coletado_em": "2027-01-01T18:50:30+00:00",
@@ -3728,6 +3648,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa"
+ },
+ "859762f892": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "859762f892",
+  "link": "https://www.bbc.com/portuguese/articles/cxp88v3pj4zjo?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2027-01-02T14:57:56+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "O que o cão dado ao papa Leão 14 revela sobre a relação do Vaticano com animais de estimação"
  },
  "85cff3f364": {
   "coletado_em": "2026-12-31T21:20:49+00:00",
@@ -3849,6 +3779,16 @@
   "status_x": "pendente",
   "titulo": "Show de fogos e águas dançantes marca chegada de 2027 na Lagoa da Pampulha, em BH"
  },
+ "8a9ae45055": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "8a9ae45055",
+  "link": "https://www.metropoles.com/colunas/manoela-alcantara/stj-autoriza-mulher-a-interromper-gestacao-de-feto-com-sindrome-de-edwards",
+  "publicado_em": "2027-01-02T14:53:10+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "STJ autoriza mulher a interromper gestação de feto com Síndrome de Edwards"
+ },
  "8afca64d30": {
   "coletado_em": "2027-01-02T00:38:06+00:00",
   "fonte": "Metrópoles",
@@ -3929,6 +3869,16 @@
   "status_x": "pendente",
   "titulo": "Alcolumbre, Marinho e Tereza: conheça os candidatos à presidência do Senado"
  },
+ "8d2a633953": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "8d2a633953",
+  "link": "https://www.metropoles.com/brasil/__trashed-4457",
+  "publicado_em": "2027-01-02T14:45:49+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Motoristas passam a receber multas de trânsito por meio eletrônico em 2027"
+ },
  "8d3ed657fa": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
   "fonte": "Folha de S.Paulo",
@@ -3989,6 +3939,16 @@
   "status_x": "pendente",
   "titulo": "Rio: bueiros transbordam esgoto perto do palco do Réveillon em Copacabana"
  },
+ "905538c0ad": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "905538c0ad",
+  "link": "https://www.metropoles.com/sao-paulo/policia-civil-traca-ultimos-passos-de-maquiador-para-investigar-morte",
+  "publicado_em": "2027-01-02T14:52:35+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Polícia Civil traça últimos passos de maquiador para investigar morte"
+ },
  "91240f99a8": {
   "coletado_em": "2026-12-31T06:04:15+00:00",
   "fonte": "g1",
@@ -4038,6 +3998,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump"
+ },
+ "9267f77c8a": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "9267f77c8a",
+  "link": "https://www.metropoles.com/esportes/cruzeiro-anuncia-a-contratacao-do-lateral-direito-vitinho-do-botafogo",
+  "publicado_em": "2027-01-02T15:13:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Cruzeiro anuncia a contratação do lateral-direito Vitinho, do Botafogo"
  },
  "92c271a5fa": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
@@ -4149,6 +4119,16 @@
   "status_x": "pendente",
   "titulo": "Após decretão, Renato Junqueira segue no comando da Secretaria de Esporte"
  },
+ "95771d87a8": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "95771d87a8",
+  "link": "https://g1.globo.com/pi/piaui/noticia/2027/01/02/bruno-vilarinho-preside-camara-teresina.ghtml",
+  "publicado_em": "2027-01-02T14:52:37+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Bruno Vilarinho toma posse como presidente da Câmara Municipal de Teresina para o biênio 2027-2028"
+ },
  "95ce77b13b": {
   "coletado_em": "2026-12-31T21:20:46+00:00",
   "fonte": "Metrópoles",
@@ -4259,15 +4239,15 @@
   "status_x": "pendente",
   "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h de sexta"
  },
- "9a02896a7f": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "9a02896a7f",
-  "link": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/",
-  "publicado_em": "2026-12-30T02:16:02+00:00",
+ "9aaf8cebf1": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "9aaf8cebf1",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2027/01/mae-de-seth-rogen-rebate-escritora-que-chamou-ator-de-pouco-atraente-voce-nao-e-legal.shtml",
+  "publicado_em": "2027-01-02T14:50:00+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump"
+  "titulo": "Mãe de Seth Rogen rebate escritora que chamou ator de pouco atraente: 'Você não é legal'"
  },
  "9acb08d557": {
   "coletado_em": "2026-12-30T23:31:58+00:00",
@@ -4299,6 +4279,16 @@
   "status_x": "pendente",
   "titulo": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não"
  },
+ "9c988b0fc6": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "9c988b0fc6",
+  "link": "https://www.metropoles.com/distrito-federal/celina-explica-extincao-das-secretarias-de-turismo-e-ciencia-e-tecnologia",
+  "publicado_em": "2027-01-02T14:53:27+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Celina explica extinção das secretarias de Turismo e Ciência e Tecnologia"
+ },
  "9ca26d6c7e": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
   "fonte": "Folha de S.Paulo",
@@ -4308,6 +4298,26 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Snap pagará até US$ 500 milhões em acordo nos EUA sobre danos à segurança de adolescentes"
+ },
+ "9d083894f2": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "9d083894f2",
+  "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
+  "publicado_em": "2027-01-02T15:10:19+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Assista ao Link Vanguarda ao vivo no g1"
+ },
+ "9d4d01a3e5": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "9d4d01a3e5",
+  "link": "https://g1.globo.com/go/goias/noticia/2027/01/02/mega-da-virada-organizador-de-bolao-de-r-11-milhoes-que-ganhou-r-294-mil-ja-pensa-no-proximo-sera-maior-ainda.ghtml",
+  "publicado_em": "2027-01-02T15:04:43+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Mega da Virada: organizador de bolão de R$ 11 milhões que ganhou R$ 294 mil já pensa no próximo: 'Será maior ainda'"
  },
  "9d7a677bc4": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
@@ -4378,6 +4388,26 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Carro bate em poste, pega fogo e fica completamente destruído no Piauí"
+ },
+ "9f5bf54e38": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "9f5bf54e38",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/iraque-tem-42-mortos-e-165-feridos-apos-novos-ataques-dos-eua-contra-o-ira.shtml",
+  "publicado_em": "2027-01-02T13:17:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Em fogo cruzado de EUA, Israel e Irã, ataques matam mais de 40 pessoas no Iraque"
+ },
+ "9fb211d291": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "9fb211d291",
+  "link": "https://www.poder360.com.br/poder-internacional/macron-convoca-conselho-de-defesa-apos-ataque-de-israel-e-eua/",
+  "publicado_em": "2027-01-02T14:32:54+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Macron convoca conselho de defesa após ataque de Israel e EUA"
  },
  "a062a3041e": {
   "coletado_em": "2026-12-31T21:20:49+00:00",
@@ -4519,6 +4549,16 @@
   "status_x": "pendente",
   "titulo": "Filhos descobrem que pai é piloto do avião durante voo e se surpreendem com declaração no alto-falante; VÍDEO"
  },
+ "a491f68605": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "a491f68605",
+  "link": "https://www.poder360.com.br/poder-internacional/ira-pede-que-vizinhos-nao-apoiem-ofensiva-de-eua-e-israel/",
+  "publicado_em": "2027-01-02T14:29:51+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Irã pede que vizinhos não apoiem ofensiva de EUA e Israel"
+ },
  "a49c242846": {
   "coletado_em": "2026-12-31T21:20:46+00:00",
   "fonte": "Metrópoles",
@@ -4639,16 +4679,6 @@
   "status_x": "pendente",
   "titulo": "ONS eleva previsão de crescimento da carga de energia no Brasil em janeiro para 8,5%"
  },
- "a92016ee15": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "a92016ee15",
-  "link": "https://www.metropoles.com/blog-do-noblat/charges/charge-do-aroeira-1011",
-  "publicado_em": "2026-12-30T08:00:26+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Charge do Aroeira"
- },
  "a94f140275": {
   "coletado_em": "2026-12-31T06:04:16+00:00",
   "fonte": "Folha de S.Paulo",
@@ -4668,16 +4698,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Polínia: satélite flagra buraco raro no gelo do mar da Antártica"
- },
- "a9d85fd12f": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "a9d85fd12f",
-  "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/30/amapa-tem-menor-indice-de-viagens-do-brasil-em-2025-e-e-o-estado-que-menos-recebeu-turistas-aponta-ibge.ghtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Amapá tem menor índice de viagens do Brasil em 2025 e é o estado que menos recebeu turistas, aponta IBGE"
  },
  "a9e8645014": {
   "coletado_em": "2026-12-31T06:04:14+00:00",
@@ -4739,6 +4759,16 @@
   "status_x": "pendente",
   "titulo": "Celina nomeia Flamarion Vidal como delegado-geral da Polícia Civil do DF"
  },
+ "ad9bca74cb": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "ad9bca74cb",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-nao-abandonara-guerra-contra-ira-e-critica-democratas.shtml",
+  "publicado_em": "2027-01-02T14:40:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Trump diz que nova ofensiva contra Irã supera a que deu início à guerra"
+ },
  "ada37850d6": {
   "coletado_em": "2026-12-31T21:20:47+00:00",
   "fonte": "g1",
@@ -4748,16 +4778,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "José Sarney recebe alta da UTI e é transferido para quarto no Sírio-Libanês"
- },
- "ade87657d6": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "ade87657d6",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/explosao-derruba-predio-residencial-e-deixa-ao-menos-oito-mortos-na-alemanha.shtml",
-  "publicado_em": "2026-12-30T08:47:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha"
  },
  "ae31896618": {
   "coletado_em": "2026-12-30T23:32:01+00:00",
@@ -4789,15 +4809,15 @@
   "status_x": "pendente",
   "titulo": "EUA usam 'mãe de todas as bombas' pela 1ª vez no Irã; veja vídeo"
  },
- "aeb4f4a4bb": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Folha de S.Paulo",
-  "id": "aeb4f4a4bb",
-  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/onda-de-calor-cresce-e-15-estados-e-distrito-federal-tem-alerta-maximo-nesta-quarta-30.shtml",
-  "publicado_em": "2026-12-30T08:00:00+00:00",
+ "af035e5e30": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "af035e5e30",
+  "link": "https://www.poder360.com.br/poder-internacional/ira-ataca-embaixadas-dos-eua-no-iraque-arabia-saudita-e-qatar/",
+  "publicado_em": "2027-01-02T15:15:43+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Onda de calor cresce e 15 estados e Distrito Federal têm alerta máximo nesta quarta (30)"
+  "titulo": "Irã ataca embaixadas dos EUA no Iraque, Arábia Saudita e Qatar"
  },
  "af92156c53": {
   "coletado_em": "2027-01-01T18:50:31+00:00",
@@ -4859,6 +4879,16 @@
   "status_x": "pendente",
   "titulo": "Mega da Virada: 35 ganhadores fazem quina e prêmio chega a até R$ 305 mil"
  },
+ "b2bd3811f6": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "b2bd3811f6",
+  "link": "https://www.poder360.com.br/poder-internacional/quem-sao-os-lideres-iranianos-mortos-em-ataque-de-israel-e-eua/",
+  "publicado_em": "2027-01-02T13:07:58+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Quem são os líderes iranianos mortos em ataque de Israel e EUA"
+ },
  "b3397e57e9": {
   "coletado_em": "2026-12-31T14:22:30+00:00",
   "fonte": "Agência Brasil",
@@ -4868,16 +4898,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira"
- },
- "b385c5788c": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "b385c5788c",
-  "link": "https://www.metropoles.com/colunas/gustavo-zucchi/brasil-espera-fim-de-ataques-de-milei-para-normalizar-relacao-com-argentina",
-  "publicado_em": "2026-12-30T08:00:06+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Brasil espera fim de ataques de Milei para normalizar relação com Argentina"
  },
  "b3db25cae5": {
   "coletado_em": "2026-12-31T21:20:47+00:00",
@@ -4949,6 +4969,16 @@
   "status_x": "pendente",
   "titulo": "Veja fotos dos preparativos para posse de Lula em Brasília"
  },
+ "b667f46189": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "b667f46189",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/tres-poderes-centrao-e-o-vencedor-da-semana-e-marina-silva-a-perdedora.shtml",
+  "publicado_em": "2027-01-02T15:00:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Três Poderes: centrão é o vencedor da semana e Marina Silva, a perdedora"
+ },
  "b673d7aa47": {
   "coletado_em": "2026-12-30T17:38:39+00:00",
   "fonte": "Folha de S.Paulo",
@@ -4999,16 +5029,6 @@
   "status_x": "pendente",
   "titulo": "Cartões de crédito terão novas regras a partir de janeiro"
  },
- "b831218afd": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "b831218afd",
-  "link": "https://www.poder360.com.br/poder-internacional/teremos-uma-cuba-livre-diz-trump/",
-  "publicado_em": "2026-12-30T01:52:34+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "“Teremos uma Cuba livre”, diz Trump"
- },
  "b8ade971b3": {
   "coletado_em": "2026-12-31T06:04:16+00:00",
   "fonte": "Poder360",
@@ -5019,15 +5039,15 @@
   "status_x": "pendente",
   "titulo": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro"
  },
- "b9aa99b89b": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "b9aa99b89b",
-  "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/retrospectiva-2026-politica.ghtml",
-  "publicado_em": "2026-12-30T09:01:00+00:00",
+ "b91eedc0cd": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "b91eedc0cd",
+  "link": "https://www.bbc.com/portuguese/articles/cmx22qwyg40eo?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2027-01-02T13:47:37+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Retrospectiva 2026: prisões, condenações, eleições e reforma administrativa marcam a política no PI"
+  "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista"
  },
  "b9aacc05ce": {
   "coletado_em": "2026-12-31T06:04:16+00:00",
@@ -5048,6 +5068,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Prazo para pré-matrícula na rede estadual de MS termina na próxima quarta"
+ },
+ "ba8c3fa4f7": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "ba8c3fa4f7",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/projeteis-sao-abatidos-em-chipre-elevando-temor-de-guerra-ampliada.shtml",
+  "publicado_em": "2027-01-02T14:33:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Projéteis são abatidos em Chipre, elevando temor de guerra ampliada"
  },
  "badb1aea85": {
   "coletado_em": "2026-12-30T17:38:38+00:00",
@@ -5099,16 +5129,6 @@
   "status_x": "pendente",
   "titulo": "\"Vai ser incrível\": Léo Santana convida público para Réveillon na Esplanada"
  },
- "bd31d4d07e": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "bd31d4d07e",
-  "link": "https://g1.globo.com/ac/acre/noticia/2026/12/30/saiba-quem-e-o-desembargador-do-acre-que-disputa-vaga-no-stj-com-outros-77-magistrados.ghtml",
-  "publicado_em": "2026-12-30T09:00:01+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Saiba quem é o desembargador do Acre que disputa vaga no STJ com outros 77 magistrados"
- },
  "bd6a3065a9": {
   "coletado_em": "2026-12-31T21:20:46+00:00",
   "fonte": "Agência Brasil",
@@ -5139,6 +5159,16 @@
   "status_x": "pendente",
   "titulo": "Pai é preso por espancar filho de 5 anos após briga por drogas com a esposa"
  },
+ "beb41d89a6": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "beb41d89a6",
+  "link": "https://www.metropoles.com/brasil/itamaraty-condena-novos-ataques-ao-ira-risco-de-escalada-de-hostilidades",
+  "publicado_em": "2027-01-02T15:10:25+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Itamaraty condena novos ataques ao Irã: \"Risco de escalada de hostilidades\""
+ },
  "bf1a3bea47": {
   "coletado_em": "2026-12-31T21:20:47+00:00",
   "fonte": "g1",
@@ -5148,6 +5178,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Evandro Leitão anuncia novos titulares das secretarias de Infraestrutura, Direitos Humanos, Agefis e Etufor"
+ },
+ "bf44267c0e": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "bf44267c0e",
+  "link": "https://www.poder360.com.br/poder-internacional/ira-nega-alegacao-de-trump-sobre-desenvolvimento-de-armas-quimicas/",
+  "publicado_em": "2027-01-02T12:54:39+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Irã nega alegação de Trump sobre desenvolvimento de armas químicas"
  },
  "bf8120291f": {
   "coletado_em": "2027-01-02T07:41:12+00:00",
@@ -5168,16 +5208,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Marca de beleza de Brad Pitt é processada por empresa de creme peniano"
- },
- "bfdc88e673": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "bfdc88e673",
-  "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/goleiro-do-santos-fc-e-esposa-publicaram-fotos-em-lancha-antes-de-acidente-em-buzios.ghtml",
-  "publicado_em": "2026-12-30T08:21:10+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Goleiro do Santos FC e esposa publicaram fotos em lancha antes de acidente em Búzios"
  },
  "c09f4e94c5": {
   "coletado_em": "2026-12-31T06:04:14+00:00",
@@ -5429,16 +5459,6 @@
   "status_x": "pendente",
   "titulo": "Com festa da posse, Janja se consolida como a real ministra da Cultura"
  },
- "c85f0f23b0": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "c85f0f23b0",
-  "link": "https://www.metropoles.com/colunas/manoela-alcantara/nem-da-rocinha-segue-na-cupula-do-tcp-apos-15-anos-de-prisao-diz-mp",
-  "publicado_em": "2026-12-30T07:00:31+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Nem da Rocinha segue na cúpula do TCP após 15 anos de prisão, diz MP"
- },
  "c9b66f9ad2": {
   "coletado_em": "2027-01-02T07:41:09+00:00",
   "fonte": "Metrópoles",
@@ -5478,6 +5498,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Aéreas dos EUA se manifestam contra tarifa para aviões brasileiros"
+ },
+ "cafd04867a": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "cafd04867a",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/quatro-jovens-morrem-apos-carro-bater-em-poste-na-zona-leste-de-sao-paulo.shtml",
+  "publicado_em": "2027-01-02T13:59:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Quatro jovens morrem após carro bater em poste na zona leste de São Paulo"
  },
  "cb36a70ae0": {
   "coletado_em": "2026-12-31T06:04:14+00:00",
@@ -5549,16 +5579,6 @@
   "status_x": "pendente",
   "titulo": "Primeiro cai a bomba, depois se fabrica a prova para justificar o ataque"
  },
- "cc13715244": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "cc13715244",
-  "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/familia-descobre-troca-de-corpo-de-idoso-durante-velorio-no-litoral-de-sp.ghtml",
-  "publicado_em": "2026-12-30T08:21:51+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Família descobre troca de corpo de idoso durante velório no litoral de SP"
- },
  "cc99650c17": {
   "coletado_em": "2026-12-30T23:32:02+00:00",
   "fonte": "Folha de S.Paulo",
@@ -5598,16 +5618,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Ministros do Lula 4 terão, em média, 56 anos na posse"
- },
- "cf339cb020": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "cf339cb020",
-  "link": "https://www.metropoles.com/colunas/ramiro-brites/sp-pode-gastar-r-50-milhoes-a-mais-com-transporte-de-lama-do-rio-tiete",
-  "publicado_em": "2026-12-30T07:30:03+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "SP pode gastar R$ 50 milhões a mais com transporte de lama do Rio Tietê"
  },
  "cf3a1753b2": {
   "coletado_em": "2026-12-31T21:20:48+00:00",
@@ -5649,6 +5659,16 @@
   "status_x": "pendente",
   "titulo": "UE passa a aplicar lei antidesmatamento; saiba o que muda para o Brasil"
  },
+ "d004e484c0": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "d004e484c0",
+  "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2027/01/02/homem-morre-apos-ser-esfaqueado-durante-confusao-em-jatauba-video.ghtml",
+  "publicado_em": "2027-01-02T14:47:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Homem morre após ser esfaqueado durante confusão em Jataúba; VÍDEO"
+ },
  "d05f1f2d7b": {
   "coletado_em": "2026-12-30T23:32:01+00:00",
   "fonte": "g1",
@@ -5658,6 +5678,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Dois jovens morrem afogados na Grande SP; estado registra 20 mortes neste mês por afogamento"
+ },
+ "d0b9918f6b": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "d0b9918f6b",
+  "link": "https://www.metropoles.com/vida-e-estilo/sobrou-vinho-da-ceia-de-ano-novo-dicas-e-receitas-para-aproveitar-a-bebida",
+  "publicado_em": "2027-01-02T15:12:40+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Sobrou vinho da ceia de Ano-Novo? Dicas e receitas para aproveitar a bebida"
  },
  "d1520d2b74": {
   "coletado_em": "2027-01-01T18:50:31+00:00",
@@ -5688,16 +5718,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "VÍDEOS: EPTV 2 Sul de Minas de quarta-feira, 30 de dezembro de 2026"
- },
- "d1a3242cf0": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "d1a3242cf0",
-  "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/rota-aventureira-reune-atrativos-com-aguas-cristalinas-e-formacoes-rochosas-no-tocantins.ghtml",
-  "publicado_em": "2026-12-30T09:00:00+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Rota aventureira reúne atrativos com águas cristalinas e formações rochosas no Tocantins"
  },
  "d23e649d23": {
   "coletado_em": "2026-12-30T23:31:58+00:00",
@@ -5738,16 +5758,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Justiça determina que Sabesp restabeleça abastecimento de água em até 24 horas em Caraguatatuba"
- },
- "d3a732673d": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "d3a732673d",
-  "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/30/clube-de-leitura-em-macapa-aposta-em-encontros-tematicos-e-aproxima-leitores-da-ficcao.ghtml",
-  "publicado_em": "2026-12-30T09:00:01+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Clube de leitura em Macapá aposta em encontros temáticos e aproxima leitores da ficção"
  },
  "d3c1de4ee1": {
   "coletado_em": "2027-01-02T00:38:08+00:00",
@@ -5879,6 +5889,16 @@
   "status_x": "pendente",
   "titulo": "Folha promoveu pré-estreias e debates com grandes nomes do cinema em 2026"
  },
+ "d9bf2a10c3": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "d9bf2a10c3",
+  "link": "https://g1.globo.com/pa/para/noticia/2027/01/02/cinco-pessoas-sao-presas-por-trafico-de-drogas-em-viseu.ghtml",
+  "publicado_em": "2027-01-02T14:51:32+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Homem é preso por tráfico e crime ambiental em Viseu"
+ },
  "d9d2b7f7c5": {
   "coletado_em": "2026-12-31T21:20:48+00:00",
   "fonte": "Folha de S.Paulo",
@@ -5908,6 +5928,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Desabamento em bar durante Réveillon deixa uma morta em Salvador"
+ },
+ "db06796607": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Folha de S.Paulo",
+  "id": "db06796607",
+  "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/maquiador-de-celebridades-e-encontrado-morto-em-frente-a-hospital-em-sp.shtml",
+  "publicado_em": "2027-01-02T14:10:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Maquiador de celebridades é encontrado morto em frente a hospital em SP"
  },
  "db1fe45b14": {
   "coletado_em": "2026-12-30T23:32:03+00:00",
@@ -5948,6 +5978,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Como entender o mundo de 2026? Jornalistas da Folha indicam o que ler, ver e ouvir para digerir este ano"
+ },
+ "dbf534d7e8": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "dbf534d7e8",
+  "link": "https://www.metropoles.com/minas-gerais/presidente-da-camara-de-bh-toma-posse-e-prega-uniao-apos-reves-de-nikolas",
+  "publicado_em": "2027-01-02T14:49:00+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Presidente da Câmara de BH toma posse e prega união após revés de Nikolas"
  },
  "dc0a16faf5": {
   "coletado_em": "2027-01-01T02:40:23+00:00",
@@ -6109,15 +6149,15 @@
   "status_x": "pendente",
   "titulo": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações"
  },
- "e366130dcf": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "e366130dcf",
-  "link": "https://www.poder360.com.br/poder-governo/lula-lidera-seguidores-e-interacoes-mas-janja-tem-maior-media-por-post/",
-  "publicado_em": "2026-12-30T09:00:49+00:00",
+ "e3443d44b5": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "e3443d44b5",
+  "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2027/01/02/justica-manda-soltar-lindemberg-alves-apos-reconhecer-autorizacao-para-viagem-ao-litoral-de-sp-durante-saida-temporaria.ghtml",
+  "publicado_em": "2027-01-02T15:01:01+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Lula lidera seguidores e interações, mas Janja tem maior média por post"
+  "titulo": "Justiça manda soltar Lindemberg Alves após reconhecer autorização para viagem ao Litoral de SP durante saída temporária"
  },
  "e3722fc24b": {
   "coletado_em": "2026-12-31T06:04:14+00:00",
@@ -6158,6 +6198,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027"
+ },
+ "e48ff93117": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "e48ff93117",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-assume-o-poder-no-ira-em-caso-de-morte-do-lider-supremo.ghtml",
+  "publicado_em": "2027-01-02T14:56:45+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Quem assume o poder no Irã em caso de morte do líder supremo?"
  },
  "e4b180ed74": {
   "coletado_em": "2026-12-30T17:38:35+00:00",
@@ -6209,15 +6259,25 @@
   "status_x": "pendente",
   "titulo": "STJ nega pedido para que líder do PCC retorne a hospital psiquiátrico"
  },
- "e6333215f4": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "e6333215f4",
-  "link": "https://www.metropoles.com/colunas/milena-teixeira/ebc-decide-transmitir-shows-da-posse-de-lula-apos-polemica-com-roger-waters",
-  "publicado_em": "2026-12-30T08:30:21+00:00",
+ "e5b3a779e1": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "Poder360",
+  "id": "e5b3a779e1",
+  "link": "https://www.poder360.com.br/poder-integras/leia-os-documentos-dos-eua-justificando-ataque-ao-ira/",
+  "publicado_em": "2027-01-02T12:29:04+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "EBC decide transmitir shows da posse de Lula após polêmica com Roger Waters"
+  "titulo": "Leia os documentos dos EUA justificando ataque ao Irã"
+ },
+ "e5fb9da844": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "e5fb9da844",
+  "link": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap2-desta-segunda-28.ghtml",
+  "publicado_em": "2027-01-02T14:52:28+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Assista ao JAP1 deste sábado (2)"
  },
  "e6e50c7352": {
   "coletado_em": "2026-12-31T21:20:47+00:00",
@@ -6289,6 +6349,16 @@
   "status_x": "pendente",
   "titulo": "São Silvestre: Núbia de Oliveira repete 3° lugar dos últimos anos"
  },
+ "ea891045c3": {
+  "coletado_em": "2027-01-02T15:16:19+00:00",
+  "fonte": "BBC News Brasil",
+  "id": "ea891045c3",
+  "link": "https://www.bbc.com/portuguese/articles/cjzxxy20gkgno?at_medium=RSS&at_campaign=rss",
+  "publicado_em": "2027-01-02T12:42:02+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "O que sabemos sobre os mais recentes ataques dos EUA e de Israel ao Irã"
+ },
  "eaaf342a02": {
   "coletado_em": "2027-01-02T07:41:09+00:00",
   "fonte": "Metrópoles",
@@ -6338,6 +6408,16 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Sancionada lei que cria cota nacional nos streamings"
+ },
+ "ebb3cde68c": {
+  "coletado_em": "2027-01-02T15:16:15+00:00",
+  "fonte": "Metrópoles",
+  "id": "ebb3cde68c",
+  "link": "https://www.metropoles.com/colunas/deixa-baixo/leitura-labial-aponta-tensao-entre-virginia-e-piloto-solta-meu-braco",
+  "publicado_em": "2027-01-02T14:59:44+00:00",
+  "resumo": "",
+  "status_x": "pendente",
+  "titulo": "Leitura labial aponta tensão entre Virginia e piloto “Solta meu braço”"
  },
  "ebdb3e40dc": {
   "coletado_em": "2027-01-01T02:40:26+00:00",
@@ -6399,15 +6479,15 @@
   "status_x": "pendente",
   "titulo": "Feliz Ano Novo pelando"
  },
- "f01bb73f4e": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "f01bb73f4e",
-  "link": "https://www.metropoles.com/vida-e-estilo/turismo/milhas-aereas",
-  "publicado_em": "2026-12-30T09:00:37+00:00",
+ "efee025f82": {
+  "coletado_em": "2027-01-02T15:16:18+00:00",
+  "fonte": "g1",
+  "id": "efee025f82",
+  "link": "https://g1.globo.com/se/sergipe/noticia/2027/01/02/acidente-entre-carro-e-moto-deixa-uma-mulher-ferida-em-rodovia-de-boquim.ghtml",
+  "publicado_em": "2027-01-02T15:05:25+00:00",
   "resumo": "",
   "status_x": "pendente",
-  "titulo": "Milhas aéreas ajudam brasileiros a viajar mais e gastar menos"
+  "titulo": "Acidente entre carro e moto deixa uma mulher ferida em rodovia de Boquim"
  },
  "f01f198a33": {
   "coletado_em": "2027-01-01T02:40:26+00:00",
@@ -6459,16 +6539,6 @@
   "status_x": "pendente",
   "titulo": "De Sasha falando sobre gravidez a soco em condomínio de luxo: veja vídeos da região que bombaram em 2026"
  },
- "f4413ec943": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "f4413ec943",
-  "link": "https://www.metropoles.com/brasil/lula-avancou-com-agendas-no-congresso-em-ano-marcado-por-eleicao-polarizada",
-  "publicado_em": "2026-12-30T07:30:18+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Lula avançou com agendas no Congresso em ano marcado por eleição polarizada"
- },
  "f48e8446c4": {
   "coletado_em": "2027-01-02T00:38:08+00:00",
   "fonte": "g1",
@@ -6478,16 +6548,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Chuva adia Réveillon e cidade deve ser a última do Acre a 'receber' 2027"
- },
- "f4a8129964": {
-  "coletado_em": "2026-12-30T09:15:16+00:00",
-  "fonte": "Metrópoles",
-  "id": "f4a8129964",
-  "link": "https://www.metropoles.com/mundo/ataque-dos-eua-a-cuba-expoe-impotencia-do-conselho-de-seguranca-da-onu",
-  "publicado_em": "2026-12-30T07:30:18+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Ataque dos EUA a Cuba expõe impotência do Conselho de Segurança da ONU"
  },
  "f546a9fb0e": {
   "coletado_em": "2026-12-31T14:22:30+00:00",
@@ -6679,16 +6739,6 @@
   "status_x": "pendente",
   "titulo": "Polícia Civil faz buscas contra dois vereadores em investigação por morte de prefeito no RJ"
  },
- "fa5dee97b5": {
-  "coletado_em": "2026-12-30T09:15:19+00:00",
-  "fonte": "Poder360",
-  "id": "fa5dee97b5",
-  "link": "https://www.poder360.com.br/poder-governo/boulos-concentra-%e2%85%94-do-engajamento-digital-dos-ministros-em-2026/",
-  "publicado_em": "2026-12-30T09:01:26+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Boulos concentra ⅔ do engajamento digital dos ministros em 2026"
- },
  "fa615dd6ed": {
   "coletado_em": "2026-12-30T17:38:36+00:00",
   "fonte": "Metrópoles",
@@ -6738,16 +6788,6 @@
   "resumo": "",
   "status_x": "pendente",
   "titulo": "Tornado e microexplosões são confirmados em cidade de SC onde postes e árvores foram derrubados pela força dos ventos"
- },
- "fc62882bb9": {
-  "coletado_em": "2026-12-30T09:15:17+00:00",
-  "fonte": "g1",
-  "id": "fc62882bb9",
-  "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/-pernas-pes-humanos-aterro-itariri-identificacao-hospitalar.ghtml",
-  "publicado_em": "2026-12-30T08:22:08+00:00",
-  "resumo": "",
-  "status_x": "pendente",
-  "titulo": "Pernas e pés humanos achados em aterro de SP tinham etiquetas com nomes de pacientes e médicos"
  },
  "fc9531676f": {
   "coletado_em": "2026-12-31T14:22:33+00:00",
